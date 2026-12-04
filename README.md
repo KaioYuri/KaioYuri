@@ -1,5 +1,4 @@
-- 🔭 I'm building values ​​at DATAPREV
-- 🌱 Learning about data and web development
+- 🌱 Always learning about data
 - 🌟 What is your favorite thing? For me, it's challenges. 🤩
 - 📫 How to reach me: 
 <div align=center>
