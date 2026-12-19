@@ -1,69 +1,83 @@
-- 🌱 Always learning about data
-- 🌟 What is your favorite thing? For me, it's challenges. 🤩
-- 📫 How to reach me: 
-<div align=center>
-<a target="_blank" href="https://www.linkedin.com/in/kaio-yuri-2063b7248/">
-  <img src="https://img.shields.io/badge/-Kaio Yuri-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kaio-yuri-2063b7248/" alt="Linkedin Badge"/>
-</a>
-<a target="_blank" href="https://api.whatsapp.com/send/?phone=5584992304932&text&type=phone_number&app_absent=0">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Whatsapp Badge"/>
-</a>
-</a>
-<a target="_blank" href="mailto:kaioyuri96@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge">
-</a>
-<a target="_blank" href="gitlab.com.br/KaioYuri">
-  <img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white" alt="Gitlab Badge">
-</a>
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=120&section=header" alt=""/>
 
+<div align="center">
 
-<div align=left>
-  
-## 🔗Stacks
-  
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white"/>
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
+# Hi, I'm Kaio Yuri 👋
 
-## 📚Library's
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
+### Data Engineer | ETL & Pipelines | Python, PySpark, SQL
 
-  
-## 🚀Frameworks
-<img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" height="29"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot"/>
+*Turning data into decisions, and pipelines into power.*
 
-## 🎲Data
-<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black">
-<img src="https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black">
-<img src="https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat-square&logo=apachespark&logoColor=black" height="28">
+📍 Natal, RN, Brazil
 
-## 💿Systems Operations
-
-<img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+<a href="https://kaioyuri.vercel.app"><img src="https://img.shields.io/badge/Portfolio-203A43?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/kaio-yuri-2063b7248/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:kaioyuri96@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://api.whatsapp.com/send/?phone=5584992304932"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://gitlab.com/KaioYuri"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/></a>
 
 </div>
+
+## 🧑‍💻 About me
+
+I build data pipelines and data products, from ingestion to the dashboard or app people use to make decisions. I have worked with wind turbine data in the energy sector and with large-scale distributed processing in the public sector.
+
+- ⚡ **Domain:** renewable energy, wind farm operations and maintenance
+- 🌱 **Learning now:** Databricks, Delta Lake and the medallion architecture
+- 🎯 **Next project:** a wind generation lakehouse built on open data from ONS, Brazil's national grid operator
+- 🤩 **Favorite thing:** challenges. What's yours?
+
+## 🔄 How I move data
+
+```mermaid
+flowchart LR
+    A["📥 Sources<br/>Turbines, databases, files"] --> B["⚙️ Ingest and transform<br/>Python, PySpark, SQL"]
+    B --> C["🗄️ Store<br/>Data Lake, Hive, PostgreSQL"]
+    C --> D["📊 Deliver<br/>Power BI, Streamlit"]
+    O["⏱️ Orchestrate<br/>Airflow, Oozie"] -.-> B
+```
+
+## 💼 What I've built
+
+| Where | Highlights |
+|---|---|
+| **Paiva Energia**<br/>BI Developer, 2024 to 2026 | Automated Airflow pipelines for daily wind turbine data<br/>Power BI dashboard for the operations room<br/>Streamlit app where clients track assets under repair, with authentication and per-client views |
+| **DATAPREV**<br/>Data Engineering Intern, 2023 to 2024 | PySpark and SQL pipelines in a distributed Big Data environment<br/>End-to-end flow from ingestion to a Hive data lake<br/>Oozie orchestration, log analysis and production support |
+| **INPE**<br/>Full Stack Developer, 2023 | Internal systems with Angular and Docker<br/>Data center infrastructure, service migration and server hardening |
+
+## 🛠️ Tech stack
+
+**Data engineering**
+
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/> <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/> <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/> <img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black" alt="Apache Hive"/> <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Apache Hadoop"/> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+
+**Analytics and data apps**
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+**Cloud and infrastructure**
+
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
+
+<details>
+<summary><b>I also build for the web</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
+
+</details>
 
 <!--
-<br>
+## 📌 Featured projects
 
-<div align=center>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=150 align="center" src="https://github-readme-stats.vercel.app/api?username=KaioYuri&theme=transparent" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=150 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=KaioYuri&theme=transparent&layout=compact&langs_count=8&card_width=320" />
-</a>
-</div>
+| Project | What it does | Stack |
+|---|---|---|
+| [project-name](https://github.com/KaioYuri/project-name) | One line about the problem and the result | Python, Airflow |
 -->
+
+<div align="center">
+<br/>
+
+**Have a data challenge? [Let's talk](https://www.linkedin.com/in/kaio-yuri-2063b7248/).**
+
+</div>
